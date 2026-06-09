@@ -1,0 +1,42 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/coverage/
+
+# Backend
+backend/target/
+backend/.m2/
+backend/.env
+backend/.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.jar
+*.war
+*.rar
+.DS_Store
