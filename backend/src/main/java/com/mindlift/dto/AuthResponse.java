@@ -1,6 +1,5 @@
 package com.mindlift.dto;
 
-import com.mindlift.security.UserPrincipal;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -13,7 +12,7 @@ import lombok.NoArgsConstructor;
 public class AuthResponse {
 
     private String token;
-    private String refreshToken;
+    private String message;
     private UserDto user;
 
     @Data
@@ -26,15 +25,5 @@ public class AuthResponse {
         private String email;
         private String firstName;
         private String lastName;
-
-        public static UserDto from(UserPrincipal principal) {
-            return UserDto.builder()
-                    .id(principal.getId())
-                    .username(principal.getUsername())
-                    .email(principal.getEmail())
-                    .firstName(principal.getFirstName())
-                    .lastName(principal.getLastName())
-                    .build();
-        }
     }
 }

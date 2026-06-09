@@ -41,6 +41,7 @@ public class User {
     private String password;
 
     @Column(columnDefinition = "boolean default true")
+    @Builder.Default
     private Boolean enabled = true;
 
     @CreationTimestamp
