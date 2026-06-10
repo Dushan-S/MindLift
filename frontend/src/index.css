@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -9,11 +11,11 @@
   }
 
   body {
-    @apply bg-slate-50 text-slate-900;
+    @apply bg-background text-[#191c1a] font-sans;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-bold tracking-tight;
+    @apply font-semibold;
   }
 
   a {
@@ -24,31 +26,31 @@
 /* Custom component styles */
 @layer components {
   .btn {
-    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+    @apply px-4 py-2 rounded-xl font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
   }
 
   .btn-primary {
-    @apply btn bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+    @apply btn bg-primary text-white hover:bg-primary/90 focus:ring-primary shadow-ambient;
   }
 
   .btn-secondary {
-    @apply btn bg-secondary-600 text-white hover:bg-secondary-700 focus:ring-secondary-500;
+    @apply btn bg-secondary text-white hover:bg-secondary/90 focus:ring-secondary shadow-ambient;
   }
 
   .btn-outline {
-    @apply btn border-2 border-slate-300 text-slate-700 hover:bg-slate-50;
+    @apply btn border-2 text-[#191c1a] hover:bg-[#ecefea];
   }
 
   .card {
-    @apply bg-white rounded-xl shadow-sm border border-slate-200 p-6;
+    @apply bg-[#f7faf5] rounded-xl shadow-ambient p-6;
   }
 
   .input {
-    @apply w-full px-4 py-2 rounded-lg border border-slate-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-all;
+    @apply w-full px-4 py-2 rounded-lg border bg-[#f7faf5] focus:border-secondary focus:ring-2 focus:ring-secondary/20 transition-all;
   }
 
   .label {
-    @apply block text-sm font-medium text-slate-700 mb-2;
+    @apply block text-sm font-medium text-[#191c1a] mb-2;
   }
 
   .badge {
@@ -56,10 +58,10 @@
   }
 
   .badge-primary {
-    @apply badge bg-primary-100 text-primary-800;
+    @apply badge bg-[#cceace] text-[#07200f];
   }
 
   .badge-success {
-    @apply badge bg-success-50 text-green-800;
+    @apply badge bg-[#cceace] text-[#07200f];
   }
 }
